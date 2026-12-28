@@ -28,9 +28,36 @@ The light on the chest is red while your character listens, yellow while it thin
 - "Let's play a story in an old castle."
 - "Wave!", "Dance!", or "Climb on that window."
 
-Weather, news, and searching send your question to the internet. Settings, Skills, says where, and turns it on.
+Weather, news, and searching send your question to the internet. Settings, Skills, says where, and turns it on. The chat window shows which pages an answer comes from.
 
 ![Reminders and daily routines](routines.jpg)
+
+## Your AI agents (Premium)
+
+1. Right-click your character and open Settings, Models. Go to **Agents on this Mac**.
+2. Choose your agent. For Claude, click **Connect Claude**. For the others, follow the steps shown there.
+3. Start a new conversation in the agent. Your character tells you when it is connected.
+
+Then ask your agent, for example: "Tell me through Sorami when the tests are done." The agent has to run on the same Mac as Sorami. With two characters on the desktop, each agent speaks through its own, and you can change who speaks for whom, mute an agent, or remove it.
+
+## Your character in World of Warcraft
+
+This is for WoW Forever on the Mac.
+
+1. Install the free addon [Character Snapshot](https://github.com/arthef/character-snapshot).
+2. In Sorami, open Settings, Skills, and turn on **Characters know my character in the game**. If the game is not in Applications, enter its folder.
+3. Play. The addon stores your character by itself. Its button **Store character** does it at once.
+
+Things to ask:
+
+- "What in my bags should I wear?"
+- "How many healing potions do I have?"
+- "What is interesting in the region I am in?"
+- "What from my bags is worth auctioning?"
+
+While the game is open, your character looks about once a minute, and speaks up for better gear, a dungeon, or quests where you are. Auction prices are the ones the addon saw when you last looked around in the auction house. Sorami only reads, and never plays.
+
+**Advice about gear is new.** It goes by your class and level, not by your talents, so a warrior who tanks gets the same advice as any other. When an item has a special effect or belongs to a set, your character says that it isn't certain. It needs the game in English, and it can be wrong.
 
 ## When it doesn't answer
 
@@ -42,4 +69,6 @@ Weather, news, and searching send your question to the internet. Settings, Skill
 
 - With everything on the Mac, conversations stay there. With a cloud service, they go to the service you chose.
 - Looking things up is optional and sends only what the question needs.
+- Agents that you connect can't read your talks, memories, or settings.
+- What the addon stored about your character in World of Warcraft goes only to the chat model you chose. Names of things in the game are looked up in the Warcraft Wiki.
 - API keys are kept in the macOS Keychain. The license check sends the key, a code for the Mac, and the Mac's name to Keyforge.

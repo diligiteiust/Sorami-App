@@ -16,6 +16,8 @@ This public repository is for downloads and [issues](https://github.com/diligite
 - Walks across your desktop, listens, and answers aloud. You can write in the chat window instead.
 - Voice, listening, and chat can all run on your Mac. Or use the AI service you already have: OpenRouter, Claude, OpenAI, Grok, or Google with an API key, or your own server such as LM Studio or Ollama.
 - Reminders and daily routines, weather, news, notes, stories, and music from your Apple Music library.
+- **A voice for your AI agents** (Premium). Claude, Codex, Cursor, Grok, Gemini, and others on your Mac can tell you out loud when they are done, ask you something, and get your spoken answer. With two characters, each agent speaks through its own.
+- **Knows your character in WoW Forever.** Ask what to wear, what is in your bags, or what is worth selling. It needs the free addon [Character Snapshot](https://github.com/arthef/character-snapshot), only reads, and never plays. Advice about gear is new, needs the game in English, and can be wrong.
 - A second character can join the talk.
 - Clothes, gear, size, and name of each character can be changed.
 
@@ -23,7 +25,7 @@ This public repository is for downloads and [issues](https://github.com/diligite
 
 Free: Vesta and Argo, two androids, with everything they can do.
 
-Premium: ten more characters and your own ones from VRM files, your own personalities, the Story Workshop, voice design, and connecting your own AI agent. $2.99 a month, $14.50 a year, or $29 once with all later versions. One key works on 3 Macs.
+Premium: ten more characters and your own ones from VRM files or character cards, your own personalities, the Story Workshop, voice design, and connecting your own AI agents. $2.99 a month, $14.50 a year, or $29 once with all later versions. One key works on 3 Macs.
 
 ## Install
 
@@ -32,6 +34,11 @@ Premium: ten more characters and your own ones from VRM files, your own personal
 3. Right-click the character for Settings and Help.
 
 To run everything on the Mac, plan 16 GB of memory or more, and 4 to 9 GB of disk space for the models. On a Mac with Intel, the chat on the Mac itself is slow, so a cloud service or your own server is the better choice there.
+
+## Questions
+
+**Why would you use Sorami for voice chat with your agent if the agent already has voice capabilities?**
+Voice in an agent's own app can count towards the limits of your plan, and ChatGPT Voice does on plans with shared usage. Sorami can listen and speak with models on your Mac, and then the voice costs nothing extra. The work of the agent itself counts as always.
 
 ## Guides
 
@@ -48,6 +55,10 @@ To run everything on the Mac, plan 16 GB of memory or more, and 4 to 9 GB of dis
 Two at once:
 
 ![Wren and Clara](docs/two.jpg)
+
+## World of Warcraft
+
+Sorami is not affiliated with, sponsored by, or endorsed by Blizzard Entertainment. World of Warcraft is a trademark or registered trademark of Blizzard Entertainment, Inc., in the U.S. and/or other countries.
 
 ## Support
 
