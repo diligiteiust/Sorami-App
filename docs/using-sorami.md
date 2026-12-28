@@ -1,5 +1,7 @@
 # Using Sorami
 
+New here? [Watch the video](https://youtu.be/cWtBG6cwZP8), two minutes.
+
 ## Talk
 
 - Hold **Control Option Space**, speak, and let go. You can change this shortcut in Settings.
@@ -25,10 +27,15 @@ The light on the chest is red while your character listens, yellow while it thin
 - "Remind me at five to call Ola."
 - "Write down that the red paint is called Rosso."
 - "Play something by Chopin." This plays songs from your library in Apple Music.
+- "What is on my to-do list?" or "Put the car service on my list for Monday." This needs the app [Nunc Age](https://diligiteiustitiam.world/nuncage/), and you turn it on in Settings, Skills.
 - "Let's play a story in an old castle."
 - "Wave!", "Dance!", or "Climb on that window."
 
 Weather, news, and searching send your question to the internet. Settings, Skills, says where, and turns it on. The chat window shows which pages an answer comes from.
+
+For the whole web, choose a service under **Whole web** in Settings, Skills: Tavily, Exa, or Brave Search with your own key, or your own SearXNG server. "Test search" shows whether it works.
+
+New items for your to-do list go into a list of Sorami's own in Nunc Age, and only those can be ticked off by voice. Your other lists are only read.
 
 ![Reminders and daily routines](routines.jpg)
 

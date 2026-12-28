@@ -31,3 +31,7 @@ Characters from other programs work too, once they are saved as VRM. Only use fi
 - It stands with both feet on the ground and looks at you in the preview.
 - It blinks, and the mouth moves when it speaks.
 - The hands don't go through the hips when it walks.
+
+## Character cards
+
+Characters from SillyTavern and similar apps come as cards: PNG pictures, JSON, or CHARX files. In Sorami, open Settings, Avatar, and choose **Bring in a character card…**. Sorami takes over the name, the personality, the life, and how they talk, and shows it all before it adds them. You pick one of the included bodies. Orders for the chat model that a card may hold are left out. This is part of Premium.
